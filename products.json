@@ -1,0 +1,62 @@
+[
+  {
+    "productId": 1,
+    "productName": "Veg Rolls",
+    "description": "Preferred by Both Vegetarains and Non Vegetarians",
+    "stock": true
+  },
+  {
+    "productId": 2,
+    "productName": "Chicken manchuria",
+    "description": "Preferred by Non Vegetarians",
+    "stock": true
+  },
+  {
+    "productId": 3,
+    "productName": "Noodles",
+    "description": "Comes under Snacks",
+    "stock": false
+  },
+  {
+    "productId": 4,
+    "productName": "pizza",
+    "description": "Preferred by Non Vegetarians",
+    "stock": true
+  },
+  {
+    "productId": 5,
+    "productName": "Burger",
+    "description": "double decker burgers",
+    "stock": true
+  },
+  {
+    "productId": 6,
+    "productName": "loaded fries",
+    "description": "cheesy creamy",
+    "stock": true
+  },
+  {
+    "productId": 7,
+    "productName": "fried chicken",
+    "description": "crispy blast",
+    "stock": true
+  },
+  {
+    "productId": 8,
+    "productName": "smoothies",
+    "description": "tasty blueberry smoothie",
+    "stock": true
+  },
+  {
+    "productId": 9,
+    "productName": "margerita pizza",
+    "description": "cheesy spicy",
+    "stock": false
+  },
+  {
+    "productId": 10,
+    "productName": "bun muska",
+    "description": "trending bunmuska with coffee",
+    "stock": false
+  }
+]
